@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,1a0533,360dab,0,005bff&height=200&section=header&text=FunkinSonicTeam&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Friday%20Night%20Funkin'%20Engine&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,0a0020,2a0080,005bff,0a0020&height=200&section=header&text=FunkinSonicTeam&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=A%20Friday%20Night%20Funkin'%20Organization&descAlignY=62&descSize=18&animation=fadeIn" width="100%"/>
 
 </div>
 
+---
+
 <div align="center">
 
+<img src="images/logo.png" width="220" alt="FunkinSonicTeam Logo"/>
+
+<br/><br/>
+
 [![GitHub Org](https://img.shields.io/badge/GitHub-FunkinSonicTeam-005bff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FunkinSonicTeam)
-[![Engine](https://img.shields.io/badge/Base-Psych%20Engine-360dab?style=for-the-badge&logo=haxe&logoColor=white)](https://github.com/ShadowMario/FNF-PsychEngine)
-[![Framework](https://img.shields.io/badge/HaxeFlixel-FF6600?style=for-the-badge&logo=haxe&logoColor=white)](https://haxeflixel.com)
-[![Platform](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20Android-00c86a?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FunkinSonicTeam)
+[![Country](https://img.shields.io/badge/Brazil-🇧🇷-009c3b?style=for-the-badge)](https://github.com/FunkinSonicTeam)
 
 </div>
 
@@ -19,9 +23,9 @@
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║          WEEK  ██░░░░░░░░░░░░░░░░░░░░░░  LOADING...     ║
 ║                                                          ║
-║   ♪  BF vs SONIC — STAGE: GREEN HILL ZONE  ♪            ║
+║            ♪  Welcome to FunkinSonicTeam  ♪             ║
+║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
@@ -29,74 +33,36 @@
 
 ---
 
-## 🎵 Sobre a Organização
+## 👋 Who We Are
 
-Bem-vindo à **FunkinSonicTeam** — uma equipe dedicada ao desenvolvimento de uma engine de **Friday Night Funkin'** com foco em **qualidade, performance e expansibilidade**.
+**FunkinSonicTeam** is a Brazilian organization passionate about **Friday Night Funkin'** and game development.
 
-Nossa engine é um fork do **Psych Engine**, construída em **HaxeFlixel / Haxe**, com suporte multiplataforma incluindo **Android**.
-
----
-
-## 🚀 Recursos da Engine
-
-- 🎮 **Baseada no Psych Engine** — compatível com a maioria dos mods existentes
-- 📱 **Suporte Mobile** — Android via compilação HaxeFlixel nativa
-- ⚙️ **Arquitetura modular** — fácil de expandir e personalizar
-- 🎨 **Suporte a Lua e HScript** — scripts de mod sem recompilar
-- 🏎️ **Otimizada para performance** — carregamento rápido e menor uso de memória
-- 🔧 **CI/CD com GitHub Actions** — builds automáticos para todas as plataformas
+We are a group of developers and modders who share a love for FNF and the Sonic franchise — bringing together creativity, code, and rhythm into one place.
 
 ---
 
-## 📦 Repositórios
+## 🎯 What We Do
 
-| Repositório | Descrição |
-|---|---|
-| 🎮 `FunkinSonic-Engine` | Engine principal |
-| 📱 `FunkinSonic-Android` | Configurações e builds Android |
-| 📁 `FunkinSonic-Assets` | Assets públicos e template de mod |
-| 📖 `.github` | Perfil da organização e templates |
+- 🎮 Develop **Friday Night Funkin'** projects
+- 🛠️ Build tools and resources for the FNF community
+- 🤝 Collaborate on open-source fan projects
+- 📱 Explore multi-platform game development
 
 ---
 
-## 🛠️ Stack Tecnológica
+## 🌎 Community
 
-<div align="center">
+We are open to contributors, modders, and anyone who loves FNF!  
+Feel free to explore our repositories, open issues, and join the fun.
 
-| Tecnologia | Versão |
-|---|---|
-| **Haxe** | `4.3.7` |
-| **HaxeFlixel** | `6.x` |
-| **Lime** | `8.x` |
-| **Psych Engine Base** | `1.0.x` |
-| **NDK Android** | `r25c` |
-
-</div>
-
----
-
-## 🤝 Como Contribuir
-
-1. **Fork** o repositório da engine
-2. Crie uma **branch** para sua feature: `git checkout -b feat/minha-feature`
-3. **Commit** suas mudanças: `git commit -m "feat: adiciona X"`
-4. Abra um **Pull Request** descrevendo o que foi feito
-
-> Leia o arquivo `CONTRIBUTING.md` antes de abrir PRs.
-
----
-
-## 📜 Licença
-
-Esta engine é distribuída sob a **Apache License 2.0**, seguindo a licença original do Psych Engine.  
-Assets e músicas do FNF pertencem aos seus respectivos criadores.
+> *More projects coming soon. Stay tuned!*
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0,005bff,360dab,0,1a0533&height=100&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0,0a0020,005bff,2a0080,0a0020&height=120&section=footer&animation=fadeIn" width="100%"/>
 
-*Made with ❤️ by the FunkinSonicTeam — Brazil 🇧🇷*
+*Made with ❤️ by FunkinSonicTeam — Brazil 🇧🇷*
 
 </div>
